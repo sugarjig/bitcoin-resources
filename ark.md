@@ -15,4 +15,5 @@ title: Ark
 
 ## Wallets
 
+- [Arké Wallet](https://github.com/GBKS/arke) - a bitcoin iOS app based on the Ark protocol prototype by Second
 - [Noah](https://github.com/BlixtWallet/noah) - A trust-minimized Ark Wallet
