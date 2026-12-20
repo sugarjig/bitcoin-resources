@@ -142,6 +142,7 @@ title: Bitcoin
 * [OpenTimestamps](https://opentimestamps.org)
 * [Ordinals](https://ordinals.com)
 * [Rootstock](https://rootstock.io/)
+* [Simple Proof](https://www.simpleproof.com)
 * [Spark](https://docs.spark.money)
 * [Web5](https://developer.tbd.website/projects/web5/) - an extra decentralized web platform
 
@@ -203,6 +204,7 @@ title: Bitcoin
 * [Bitcoin Treasuries (Bitbo)](https://bitbo.io/treasuries/)
 * [BitcoinTV.com](https://bitcointv.com)
 * [Blockstream Research](https://research.blockstream.com) - A Bitcoin-focused cryptography team
+* [The Book of Bitcoin](https://bookofbitcoin.io) - 
 * [Brok](https://brok.agenc.ag) - A cypherpunk canon and a small language model named Brok, packaged as 65 Bitcoin inscriptions
 * [BTC Map](https://btcmap.org) - Find places to spend sats wherever you are.
 * [A complete history of Bitcoin’s consensus forks](https://blog.bitmex.com/bitcoins-consensus-forks/)
@@ -234,6 +236,7 @@ title: Bitcoin
 * [mako](https://github.com/chjj/mako) - written in C
 * [myNode](https://mynodebtc.com)
 * [Nigiri Bitcoin](https://nigiri.vulpem.com) - A delicious docker box for special Bitcoin and Liquid cookings
+* [rbitcoin](https://rbitcoin.org) - Bitcoin full node in Rust
 * [Samourai Dojo](https://code.samourai.io/dojo/samourai-dojo)
 * [Statoshi](https://jlopp.github.io/statoshi/)
 * [utreexod](https://github.com/utreexo/utreexod) - full node bitcoin implementation with support for utreexo accumulators
